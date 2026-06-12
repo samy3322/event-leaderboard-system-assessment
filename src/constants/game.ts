@@ -1,0 +1,2 @@
+export const MIN_SCORE_TO_QUALIFY = 10;
+export const PLAYERS_PER_LEADERBOARD = 20;
